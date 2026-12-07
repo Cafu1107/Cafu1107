@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Cafu 👋</h1>
 
 <p align="center">
-  I build small, focused, open-source tools that replace bloated software: for webcams, gaming mice, Windows reinstalls and electronics workbenches.
+  I build small, focused, open-source tools that replace bloated software: for webcams, gaming mice, hands-free computer control, Windows reinstalls and electronics workbenches.
 </p>
 
 <p align="center"><a href="#-türkçe">🇹🇷 Türkçe aşağıda</a></p>
@@ -27,6 +27,12 @@ My portfolio as a little game: every project below is also a cartridge in a cart
 ---
 
 ## 🚀 Projects
+
+### 🙂 [Mimik](https://github.com/Cafu1107/mimik) · [download](https://github.com/Cafu1107/mimik/releases/latest)
+Use your computer with your face, for people who cannot use their hands. Move the pointer with your eyes or head and click with facial expressions (smile, raise eyebrows, wink and more), using only an ordinary webcam. The AI runs on the device, so the video never leaves it. Built for a hackathon, Turkish and English.
+`TypeScript` `React` `Rust` `Tauri 2` `MediaPipe`
+
+<a href="https://github.com/Cafu1107/mimik"><img src="https://raw.githubusercontent.com/Cafu1107/mimik/main/docs/banner.png" width="100%" alt="Mimik"></a>
 
 ### ☀️ [Sunseat](https://github.com/Cafu1107/sunseat) · [live demo](https://cafu1107.github.io/sunseat/)
 Which car seat will the sun hit? Pick a route, a departure time and your car, and see minute by minute how much sun every seat gets, with alternative routes, the best time to leave, glare warnings, cabin temperature and a park mode that tells you which way to face. Installable, Turkish and English.
@@ -79,7 +85,7 @@ Inventory app for electronic parts, with automatic photo search, a photo editor,
 
 ## 🇹🇷 Türkçe
 
-Merhaba, ben Cafu! Webcam, mouse, format ve elektronik atölyesi için; şişkin, sürekli arka planda çalışan programların yerini alan sade ve açık kaynak araçlar geliştiriyorum.
+Merhaba, ben Cafu! Webcam, mouse, elsiz bilgisayar kontrolü, format ve elektronik atölyesi için; şişkin, sürekli arka planda çalışan programların yerini alan sade ve açık kaynak araçlar geliştiriyorum.
 
 ### 🎮 Cafu'nun Odası
 
@@ -87,6 +93,7 @@ Portfolyom küçük bir oyun: aşağıdaki her proje, çizgi film tarzı bir ağ
 
 ### Projeler
 
+- 🙂 **[Mimik](https://github.com/Cafu1107/mimik)** · [indir](https://github.com/Cafu1107/mimik/releases/latest): Bilgisayarını yüzünle kullan; elini kullanamayan insanlar için. İmleci gözlerinle ya da başınla yönet, mimiklerinle (gülümseme, kaş kaldırma, göz kırpma ve daha fazlası) tıkla; sadece sıradan bir webcam yeterli. Yapay zekâ cihazda çalışır, görüntü bilgisayardan çıkmaz. Bir hackathon için geliştirildi; Türkçe ve İngilizce.
 - ☀️ **[Sunseat](https://github.com/Cafu1107/sunseat)** · [canlı demo](https://cafu1107.github.io/sunseat/): Güneş arabada hangi koltuğa vuracak? Rotanı, çıkış saatini ve arabanı seç; her koltuğa dakika dakika ne kadar güneş geldiğini gör. Alternatif rotalar, en iyi çıkış saati, göz kamaşması uyarısı, kabin sıcaklığı ve "hangi yöne park etmeli" modu var. Telefona kurulabilir, Türkçe ve İngilizce.
 - 🏀 **[Pota](https://github.com/Cafu1107/pota)** · [canlı demo](https://cafu1107.github.io/pota/): Basketbol Süper Ligi ve EuroLeague'den NBA'e 18 ligin canlı skorları ve istatistikleri: box score, maç akışı, şut haritası, geçmiş maçlar, resmî YouTube kanallarından maç özetleri, denetimli yorumlar, puan durumu ve haberler; Türkçe ve İngilizce. Reklam ve bahis oranı yok, uygulama olarak yüklenebilir.
 - 🎥 **[Kadraj](https://github.com/Cafu1107/kadraj)** · [web sitesi](https://cafu1107.github.io/kadraj/) · [indir](https://github.com/Cafu1107/kadraj/releases/latest): Telefonunu bilgisayarının kamerası yapar; yapay zekâ ile arka plan bulanıklaştırma ve değiştirme, filtreler, çerçeveler ve isim etiketiyle. Telefona uygulama kurmak yok: QR kodu okut, Zoom, Teams, Discord ve Meet'te kamera olarak görünsün.
